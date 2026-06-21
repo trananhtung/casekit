@@ -3,10 +3,10 @@
 > Tiny, type-safe **case conversion** — camel / snake / kebab / Pascal / CONSTANT / title, acronym-aware splitting, and **deep object-key transformers**. **Zero dependencies**.
 
 [![CI](https://github.com/trananhtung/casekit/actions/workflows/ci.yml/badge.svg)](https://github.com/trananhtung/casekit/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/casekit.svg)](https://www.npmjs.com/package/casekit)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/casekit)](https://bundlephobia.com/package/casekit)
-[![types](https://img.shields.io/npm/types/casekit.svg)](https://www.npmjs.com/package/casekit)
-[![license](https://img.shields.io/npm/l/casekit.svg)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/@billdaddy/casekit.svg)](https://www.npmjs.com/package/@billdaddy/casekit)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@billdaddy/casekit)](https://bundlephobia.com/package/@billdaddy/casekit)
+[![types](https://img.shields.io/npm/types/@billdaddy/casekit.svg)](https://www.npmjs.com/package/@billdaddy/casekit)
+[![license](https://img.shields.io/npm/l/@billdaddy/casekit.svg)](./LICENSE)
 
 Every codebase ends up with a `toSnake`/`toCamel` helper that almost works —
 until it hits `parseHTTPSResponse` or a nested API payload. `casekit` does the
@@ -15,7 +15,7 @@ the part most libraries skip — **recursively rewrites object keys** so a
 `snake_case` API response becomes idiomatic `camelCase`. **Zero dependencies**.
 
 ```ts
-import { camelCase, camelKeys } from "casekit";
+import { camelCase, camelKeys } from "@billdaddy/casekit";
 
 camelCase("parseHTTPSResponse");                       // "parseHttpsResponse"
 camelKeys({ user_id: 1, home_address: { zip_code: 0 } });
@@ -39,8 +39,8 @@ camelKeys({ user_id: 1, home_address: { zip_code: 0 } });
 ## Install
 
 ```bash
-npm install casekit
-# or: pnpm add casekit  /  yarn add casekit  /  bun add casekit
+npm install @billdaddy/casekit
+# or: pnpm add @billdaddy/casekit  /  yarn add @billdaddy/casekit  /  bun add @billdaddy/casekit
 ```
 
 ## String cases
@@ -49,7 +49,7 @@ npm install casekit
 import {
   camelCase, pascalCase, snakeCase, kebabCase, constantCase,
   dotCase, pathCase, titleCase, sentenceCase, noCase, words,
-} from "casekit";
+} from "@billdaddy/casekit";
 
 camelCase("foo_bar");        // "fooBar"
 pascalCase("foo-bar");       // "FooBar"
@@ -70,7 +70,7 @@ All converters accept any casing as input and are idempotent.
 ## Object keys
 
 ```ts
-import { camelKeys, snakeKeys } from "casekit";
+import { camelKeys, snakeKeys } from "@billdaddy/casekit";
 
 // Normalize an API response to idiomatic JS:
 const user = camelKeys(await res.json());
