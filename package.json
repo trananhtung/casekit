@@ -1,6 +1,6 @@
 {
   "name": "@billdaddy/casekit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny, type-safe case conversion — camel/snake/kebab/Pascal/CONSTANT/title, acronym-aware word splitting, and deep object-key transformers. Zero dependencies.",
   "keywords": [
     "case",
